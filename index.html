@@ -18,7 +18,7 @@ a.item:active{background:#fff4e0}
 </head>
 <body>
 <div class="wrap">
-<h1>엄마여기봐봐 꿀템 링크</h1>
+<h1>엄마여기봐봐 꿀템 링크</h1><input class="search" type="search" placeholder="🔍 번호나 상품명으로 검색 (예: 3, 가습기)" aria-label="상품 검색">
 <p class="sub">오늘의 꿀템, 종이처럼 가볍게!</p>
 
 <a class="item" href="https://link.coupang.com/a/jDTy9CMlfU"><div class="name">1. 차량용 자동 에어매트</div><div class="price">오직 이 링크에서만 34% 할인된 가격!</div></a><a class="item" href="https://link.coupang.com/a/junRzNHffU"><div class="name">2. 패딩조끼</div><div class="price">9,900원 · 71% 할인</div></a>
@@ -42,23 +42,22 @@ a.item:active{background:#fff4e0}
 <p class="note">쿠팡 파트너스 활동의 일환으로 일정액의 수수료를 제공받습니다.</p>
 </div>
 <style>
-.search{width:100%;box-sizing:border-box;padding:14px 16px;margin-bottom:16px;border:2px solid #f0dcc0;border-radius:16px;font-size:16px;background:#fff;color:#333;outline:none}
+.search{display:block;width:100%;box-sizing:border-box;margin:12px auto 14px;padding:18px;font-size:18px;border:3px solid #f0a04b;border-radius:14px;background:#fff;outline:none}
 .search:focus{border-color:#e65100}
 .no-result{display:none;text-align:center;color:#888;padding:32px 0;margin:0}
 </style>
 <script>
 (function () {
-  var input = document.createElement('input');
-  input.type = 'search';
-  input.className = 'search';
-  input.placeholder = '번호나 상품명으로 검색 (예: 3, 가습기)';
-  input.setAttribute('aria-label', '상품 검색');
+  var input = document.querySelector('.search');
+  /* 검색란은 제목 바로 아래 HTML에 고정되어 있습니다. */
+  /* 검색란은 제목 바로 아래 HTML에 고정되어 있습니다. */
+  /* 검색란은 제목 바로 아래 HTML에 고정되어 있습니다. */
+  /* 검색란은 제목 바로 아래 HTML에 고정되어 있습니다. */
   var empty = document.createElement('p');
   empty.className = 'no-result';
   empty.textContent = '검색 결과가 없어요. 다른 번호나 단어로 검색해 보세요.';
   var items = Array.prototype.slice.call(document.querySelectorAll('a.item'));
-  var sub = document.querySelector('.sub');
-  sub.parentNode.insertBefore(input, sub.nextSibling);
+  /* 검색란 위치는 제목 바로 아래로 고정되어 있습니다. */
   var note = document.querySelector('.note');
   note.parentNode.insertBefore(empty, note);
   input.addEventListener('input', function () {
